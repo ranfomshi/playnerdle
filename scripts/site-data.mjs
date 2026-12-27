@@ -79,11 +79,11 @@ export const games = [
     format: 'Fifty progressive levels', round: 'About 2–8 minutes',
     how: 'Compare the target with the candidate swatches and select the exact match. Differences become smaller as the level rises, so early instinct gives way to careful comparison.',
     why: 'The difficulty curve is visible and immediate: the task never changes, but your eye must become more precise.',
-    related: ['guesshue', 'colourmatch', 'tintuition']
+    related: ['colormatch', 'guesshue', 'tintuition']
   },
   {
     slug: 'colormatch', name: 'Colour Match', category: 'Colour', image: '/images/cm.jpg',
-    description: 'Play a free RGB colour matching game. Recreate the target with red, green and blue controls, then compare your submitted values with the answer.',
+    description: 'Play a free online colour matching game: mix red, green and blue (RGB) to match the target color, then see how close you got. New daily colour, no download.',
     format: 'One daily target and one submission', round: 'About 2–4 minutes',
     how: 'Study the target, adjust the red, green and blue controls, and submit your closest mix. The result reveals the target RGB beside your values and scores the total channel difference.',
     why: 'Colour Match turns an intuitive visual judgement into understandable numeric feedback without revealing the answer before commitment.',
@@ -119,7 +119,7 @@ export const games = [
     format: 'Endless four-second rounds', round: 'Usually 1–5 minutes',
     how: 'Scan the colour grid and select the tile whose hue differs from the rest. A correct choice extends the streak and reduces the colour gap; a miss ends the run.',
     why: 'The four-second limit keeps perception instinctive, while the adaptive hue gap gives every streak a natural difficulty curve.',
-    related: ['shiftyfades', 'reaction', 'secondsight']
+    related: ['colormatch', 'shiftyfades', 'secondsight']
   },
   {
     slug: 'tintuition', name: 'Tintuition', category: 'Colour', image: '/images/tintuition.png',
@@ -143,7 +143,7 @@ export const games = [
     format: 'Progressive memory streak', round: 'About 2–6 minutes',
     how: 'Watch the sequence without making choices, hold the order in memory, and reproduce it only when playback ends. Longer patterns follow successful answers.',
     why: 'The interface separates watching from answering, so the challenge measures the sequence you retained rather than your ability to copy it live.',
-    related: ['afterimage', 'deadcentre', 'trak']
+    related: ['heardle', 'afterimage', 'deadcentre']
   },
   {
     slug: 'deadcentre', name: 'Dead Centre', category: 'Logic', image: '/images/hunt.png',

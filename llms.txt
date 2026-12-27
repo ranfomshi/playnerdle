@@ -7,7 +7,7 @@
 - Editorial policy: https://bludle.com/editorial-policy/
 - Journal: https://bludle.com/blogs/
 - Sitemap: https://bludle.com/sitemap.xml
-- Last updated: 2026-10-12
+- Last updated: 2026-12-27
 
 ## Games
 
@@ -18,7 +18,7 @@
 - [Codle](https://bludle.com/codle/): Play Codle free and decode five-letter word ciphers built from shifting, mirroring, reversing and alternating alphabet rules. Format: Progressive code-breaking rounds. Typical round: About 3–6 minutes.
 - [Connex](https://bludle.com/connex/): Looking for games like Connections? Play Connex free and sort sixteen words into four hidden groups by finding the precise link shared by each set. Format: Browser word-association puzzle. Typical round: About 5–10 minutes.
 - [Word Mash](https://bludle.com/wordmash/): Build a chain of overlapping words by finding the shared letters that join one answer to the next. Format: Daily overlap puzzle. Typical round: About 3–5 minutes.
-- [Glyph](https://bludle.com/glyph/): Identify daily words from their typographic silhouettes before the individual letters are revealed. Format: Five daily silhouette puzzles. Typical round: About 3–6 minutes.
+- [Glyph](https://bludle.com/glyph/): Guess five daily words from their typographic silhouettes. Use the shape of lowercase letters and optional clues before the answers are revealed. Format: Five daily silhouette puzzles. Typical round: About 3–6 minutes.
 - [Borrowed Letters](https://bludle.com/borrowedletters/): Repair five clue answers whose misplaced letters have been passed around a circular chain. Format: Daily circular word puzzle. Typical round: About 5–8 minutes.
 - [Word Bridge](https://bludle.com/wordbridge/): Play a free daily linking word game. Find the one middle word that completes two familiar compound words or phrases in three attempts. Format: One daily linking-word puzzle. Typical round: About 1–3 minutes.
 - [Rulebreaker](https://bludle.com/rulebreaker/): Play a free daily cipher game. Build, tune and reorder live transformation rules until an encrypted phrase becomes readable. Format: One daily cipher plus guided training. Typical round: About 3–8 minutes.
@@ -26,7 +26,7 @@
 ### Colour games
 
 - [Shifty Fades](https://bludle.com/shiftyfades/): Find the exact target colour among near matches across fifty increasingly subtle levels. Format: Fifty progressive levels. Typical round: About 2–8 minutes.
-- [Colour Match](https://bludle.com/colormatch/): Play a free RGB colour matching game. Recreate the target with red, green and blue controls, then compare your submitted values with the answer. Format: One daily target and one submission. Typical round: About 2–4 minutes.
+- [Colour Match](https://bludle.com/colormatch/): Play a free online colour matching game: mix red, green and blue (RGB) to match the target color, then see how close you got. New daily colour, no download. Format: One daily target and one submission. Typical round: About 2–4 minutes.
 - [Afterimage](https://bludle.com/afterimage/): Take a free online colour memory test. Study a colour, let it disappear, then rebuild it from memory with RGB controls across five rounds. Format: Five daily memory rounds. Typical round: About 4–7 minutes.
 - [Second Sight](https://bludle.com/secondsight/): Take a free colour perception test. Remember two fleeting colours and identify whether the second became brighter, darker or shifted in hue. Format: Ten daily colour comparisons. Typical round: About 3–5 minutes.
 - [Chroma Lock](https://bludle.com/chromalock/): Stop a cycling colour at the instant it matches the target in a compact visual timing puzzle. Format: Progressive timing challenge. Typical round: About 2–5 minutes.

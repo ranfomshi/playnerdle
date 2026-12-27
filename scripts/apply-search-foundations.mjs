@@ -22,6 +22,7 @@ const editorialOverrides = new Map([
   ['bludle/index.html', ['Bludle: Decode the Blue Word | Free Word Game', 'Play Bludle free and decode a five-letter word from shades of blue, with A at the light end and Z at the darkest end of the alphabet spectrum.']],
   ['codle/index.html', ['Codle — Free Daily Word Cipher Game | Play Online', "Decode today's five-letter cipher using shifts, mirrors, reversals and alternating rules. Play Codle free online with five attempts and no download."]],
   ['glyph/index.html', ['Glyph — Daily Word Silhouette Puzzle | Bludle', 'Guess five daily words from their typographic silhouettes. Use the shape of lowercase letters and optional clues before the answers are revealed.']],
+  ['colormatch/index.html', ['Colour Matching Game Online (Color Match) | Bludle', 'Play a free online colour matching game: mix red, green and blue (RGB) to match the target color, then see how close you got. New daily colour, no download.']],
   ['guesshue/index.html', ['Guess Hue — Spot the Different Colour in Four Seconds | Bludle', 'Spot the different colour before the four-second timer runs out. Play Guess Hue free; each correct pick narrows the hue gap.']],
   ['blogs/2.html', ['The Rise of Handheld Electronic Word Games', 'Trace handheld word games from early LCD devices to modern mobile puzzles, including the design ideas that made portable play enduring.']],
   ['blogs/13.html', ['Beyond Wordle: Eight Original Daily Word Game Mechanics', 'Explore daily word games that use colour decoding, silhouettes, borrowed letters and overlapping answers instead of copying Wordle’s core loop.']],
@@ -43,6 +44,13 @@ const gameResources = new Map([
   ['tintuition', [['/colour-puzzle-games/', 'colour puzzle games'], ['/no-download-games/', 'no-download games']]],
   ['alternate', [['/reaction-games/', 'reaction games'], ['/no-download-games/', 'no-download games']]],
   ['trak', [['/reaction-games/', 'reaction games'], ['/brain-training-games/', 'brain-training games']]]
+]);
+
+const hubResources = new Map([
+  ['colour-puzzle-games', [['/blogs/7', 'word games for colour lovers']]],
+  ['wordle-alternatives', [['/blogs/19', 'Quordle gameplay guide'], ['/blogs/10', 'daily word puzzle strategy']]],
+  ['daily-word-games', [['/blogs/10', 'how to solve daily word puzzles faster'], ['/blogs/8', 'why we love word puzzles']]],
+  ['brain-training-games', [['/heardle/', 'Heardle, a melody memory game'], ['/blogs/8', 'the science of why we love word puzzles']]]
 ]);
 
 function walk(directory) {
@@ -197,6 +205,7 @@ function hubGuide(hub) {
       ${selected.map(game => `<tr><th><a href="/${game.slug}/">${escapeHtml(game.name)}</a></th><td>${escapeHtml(game.description)}</td><td>${escapeHtml(game.format)}</td><td>${escapeHtml(game.round)}</td></tr>`).join('\n      ')}
     </tbody></table></div>
     <p class="method-note"><strong>How this guide is made:</strong> selections are based on the rules, pacing and accessibility of Bludle’s own games. No placement is paid for. See the <a href="/editorial-policy/">editorial policy</a>.</p>
+    ${hubResources.has(hub.slug) ? `<p class="guide-links"><strong>Useful next reads:</strong> ${hubResources.get(hub.slug).map(([href, label]) => `<a href="${href}">${escapeHtml(label)}</a>`).join(' · ')}</p>` : ''}
     <!-- bludle-related-hubs:start -->
     <nav class="related-games" aria-label="Related game guides">
       <span>More guides</span>${relatedHubs.map(item => `<a href="/${item.slug}/">${escapeHtml(item.name)}</a>`).join('')}
