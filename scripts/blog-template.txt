@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{title}</title>
+  <meta name="description" content="{description}">
+  <link rel="stylesheet" href="/blogs/blog.css">
+  <script src="/globalNav/consentManager.js"></script>
+  <script type="module" src="/globalNav/globalNav.js"></script>
+  <link rel="stylesheet" href="/globalNav/bludleDesignSystem.css">
+</head>
+<body>
+  <div id="navbar-container"></div>
+  <header>
+    <h1>{title}</h1>
+    <p class="published-date">Published: {YYYY-MM-DD}</p>
+  </header>
+  <main>
+    <p>{opening answer}</p>
+    <section>
+      <h2>{heading}</h2>
+      <p>{text}</p>
+    </section>
+    <!-- about half way through the article, between two sections -->
+    <section class="blog-ad-unit" aria-label="Sponsored">
+      <p class="ad-label">Sponsored</p>
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5140172230633441" data-ad-slot="4572198603" data-ad-format="auto" data-full-width-responsive="true" data-ad-placement="blog_article_midpoint"></ins>
+    </section>
+    <section>
+      <h2>{next step}</h2>
+      <p>{text}</p>
+      <nav class="related-games" aria-label="Related games">
+        <span>Play next</span>
+        <a href="/{game}/">{Game}</a>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>
